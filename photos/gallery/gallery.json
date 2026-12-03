@@ -1,28 +1,84 @@
 {
   "title": "My Gallery",
   "description": "Photos published with Simple Photo Gallery and GitHub Pages.",
+  "url": "https://simplephotogallery.github.io/github-pages-template-e2e/",
   "headerImage": "sample-01.webp",
-  "metadata": {},
+  "headerImageBlurHash": "LZFsMZt89EIo_4RiIUah?ca{j^Rj",
+  "metadata": {
+    "image": "https://simplephotogallery.github.io/github-pages-template-e2e/gallery/images/social-media-card.jpg"
+  },
   "sections": [
     {
       "images": [
         {
           "type": "image",
           "filename": "sample-01.webp",
-          "width": 0,
-          "height": 0
+          "width": 1024,
+          "height": 1024,
+          "thumbnail": {
+            "path": "sample-01.avif",
+            "pathRetina": "sample-01@2x.avif",
+            "width": 300,
+            "height": 300,
+            "blurHash": "LZFsMZt89EIo_4RiIUah?ca{j^Rj"
+          },
+          "lastMediaTimestamp": "2026-12-03T14:48:57.781Z"
         },
         {
           "type": "image",
           "filename": "sample-02.webp",
-          "width": 0,
-          "height": 0
+          "width": 1024,
+          "height": 1024,
+          "thumbnail": {
+            "path": "sample-02.avif",
+            "pathRetina": "sample-02@2x.avif",
+            "width": 300,
+            "height": 300,
+            "blurHash": "LsCtO[XoROnh%%s,aebIo~jEjtkD"
+          },
+          "lastMediaTimestamp": "2026-12-03T14:48:57.781Z"
         },
         {
           "type": "image",
           "filename": "sample-03.webp",
-          "width": 0,
-          "height": 0
+          "width": 1024,
+          "height": 1024,
+          "thumbnail": {
+            "path": "sample-03.avif",
+            "pathRetina": "sample-03@2x.avif",
+            "width": 300,
+            "height": 300,
+            "blurHash": "LfPGy@VqROxu.mI;WBfkx[x^tRf6"
+          },
+          "lastMediaTimestamp": "2026-12-03T14:48:57.781Z"
+        },
+        {
+          "type": "video",
+          "filename": "clip.mp4",
+          "width": 120,
+          "height": 80,
+          "thumbnail": {
+            "path": "clip.avif",
+            "pathRetina": "clip@2x.avif",
+            "width": 300,
+            "height": 200,
+            "blurHash": "LL9$yF{];csr|D[k,9sS;c,9#*n~"
+          },
+          "lastMediaTimestamp": "2026-12-03T14:48:57.781Z"
+        },
+        {
+          "type": "image",
+          "filename": "portrait-exif.jpg",
+          "width": 50,
+          "height": 100,
+          "thumbnail": {
+            "path": "portrait-exif.avif",
+            "pathRetina": "portrait-exif@2x.avif",
+            "width": 150,
+            "height": 300,
+            "blurHash": "LK0036fZfQfZfWfSfQfSfQfQfQfQ"
+          },
+          "lastMediaTimestamp": "2026-12-03T14:48:57.781Z"
         }
       ]
     }
